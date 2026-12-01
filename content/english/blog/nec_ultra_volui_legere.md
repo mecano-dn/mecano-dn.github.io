@@ -4,7 +4,7 @@ author: Luisa Ripoll-Alberola
 author_cat: "phds"
 date: 2026-12-01
 draft: true
-summary: "Goodreads recently introduced an undeleteable "Did Not Finish" folder, which bothered me more than it should have. The underlying assumption of this design decision is that a book only truly counts if you read it from cover to cover. This enforces a canonical way of reading that I challenge throughout the article, providing examples of how reading has always been messier than something that can be categorised into folders."
+summary: "Goodreads recently introduced an undeleteable Did Not Finish folder, which bothered me more than it should have. The underlying assumption of this design decision is that a book only truly counts if you read it from cover to cover. This enforces a canonical way of reading that I challenge throughout the article, providing examples of how reading has always been messier than something that can be categorised into folders."
 tags:
   - Goodreads
   - Reading
