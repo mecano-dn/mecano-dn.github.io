@@ -67,7 +67,7 @@ Why? Because reading is always a creative act, just as creative as writing. We a
 
 [^1]: The only thing I don’t love about it is that it is owned by Amazon.
 
-[^2]: My first record on the platform is 22 September 2019, so I would consider myself one of those. In case you want to become friends, my username is [goodreads.com/luisarip](goodreads.com/luisarip).
+[^2]: My first record on the platform is 22 September 2019, so I would consider myself one of those. In case you want to become friends, my username is [goodreads.com/luisarip](https://www.goodreads.com/luisarip).
 
 [^3]: Not everyone liked the book. [Here](https://www.theparisreview.org/blog/2017/11/02/on-unread-books/) you can read Umberto Eco’s sharp review.
 
