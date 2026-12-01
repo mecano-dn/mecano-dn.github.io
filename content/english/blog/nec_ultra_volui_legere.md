@@ -50,7 +50,7 @@ this had the inevitable result of ruining the sequential order of the other thre
 
 This system of columns is usually called "the Eusebian canons", a set of 10 tables in which gospel passages are categorised according to whether they appear in one, two, three or all four gospels. In this excerpt, Eusebius argues that parallel reading should complement sequential reading. While he admits that **parallel reading** is less coherent, he believes that it is more useful than trying to artificially impose the same sequence on four different accounts. 
 
-![image 1](../assets/images/blog/eusebian_canons.jpg)
+![image 1](../assets/images/blog/eusebian_canons.png)
 *Example of the Eusebian canons as they were commonly depicted in manuscripts. Photo from [The Museum of the Bible](https://www.museumofthebible.org/magazine/history/referencing-the-gospels-eusebiuss-canon-tables).*
 
 The second reading method I have been experimenting with is related to annotation: **classificational reading**. When one annotates texts, one is classifying them into categories that influence their interpretation. This concept was also prevalent in antiquity. For example, Pliny the Elder (23/24–79 CE) arranged copied notes in a personal archival system.
