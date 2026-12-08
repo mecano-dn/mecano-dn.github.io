@@ -32,7 +32,7 @@ features:
       link: "/people"
 
   - title: "Our blog"
-    image: "images/illustrations/mecano-travel-mug.jpg"
+    image: "images/blog/eusebian_canons.png"
     content: "Each month, the MECANO PhDs publish blog posts, in which they explore topics linked to their research in and out of academia, tell about their stays at partner institutions, or write personal reflections."
     button:
       enable: true
