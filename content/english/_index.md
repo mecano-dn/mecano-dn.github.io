@@ -7,17 +7,6 @@ banner:
   
 # Features
 features:
-  - title: "Our events"
-    image: "images/illustrations/mecano-travel-mug.jpg"
-    content: ""
-    bulletpoints:
-      - Practical training during workshops
-      - Theoretical and methodological discussions during spring schools
-    button:
-      enable: true
-      label: "Discover MECANO events"
-      link: "/events"
-    
   - title: "Who we are"
     image: "images/illustrations/mecano-kick-off-group.jpg"
     content: "MECANO is a doctoral network realised in the framework of MSCA Actions. It joins ten PhD projects hosted at five partner universities, each of which explores the themes of canon and canonicity from its unique angle."
@@ -38,7 +27,20 @@ features:
       enable: true
       label: "Read the latest blog posts"
       link: "/blog"
+
+  - title: "Our events"
+    image: "images/illustrations/mecano-travel-mug.jpg"
+    content: "The network comes together twice a year for a training event hosted by one of the unviersities"
+    bulletpoints:
+      - Practical training during workshops
+      - Theoretical and methodological discussions during spring schools
+    button:
+      enable: true
+      label: "Discover MECANO events"
+      link: "/events"
 ---
+
+
 <!--
 {{< notice "Open PhD positions" >}}
 **Pulse and Physiology in Hellenistic Science**: <https://euraxess.ec.europa.eu/jobs/190367>
@@ -47,3 +49,5 @@ features:
  
 {{< /notice >}}
 -->
+
+test
