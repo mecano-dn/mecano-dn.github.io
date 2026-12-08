@@ -1,5 +1,5 @@
 ---
-title: "MECANO: MSCA Doctoral Network"
+title: ""
 meta_title: "About"
 description: "this is meta description"
 image: false
