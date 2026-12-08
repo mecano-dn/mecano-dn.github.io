@@ -30,21 +30,16 @@ pageRef = "/people"
 
 [[main]]
 weight = 6
-name="Consortium"
-pageRef = "/consortium"
-
-[[main]]
-weight = 7
 name="Blog"
 pageRef = "/blog"
 
 [[main]]
-weight = 8
+weight = 7
 name="Contact"
 pageRef="/contact"
 
 [[main]]
-weight = 9
+weight = 8
 name = "Internal"
 pageRef = "/internal"
 
