@@ -7,13 +7,16 @@ banner:
   
 # Features
 features:
-  - title: "Our blog"
+  - title: "Our events"
     image: "images/illustrations/mecano-travel-mug.jpg"
-    content: "Each month, the MECANO PhDs publish blog posts, in which they explore topics linked to their research in and out of academia, tell about their stays at partner institutions, or write personal reflections."
+    content: ""
+    bulletpoints:
+      - Practical training during workshops
+      - Theoretical and methodological discussions during spring schools
     button:
       enable: true
-      label: "Read the latest blog posts"
-      link: "/blog"
+      label: "Discover MECANO events"
+      link: "/events"
     
   - title: "Who we are"
     image: "images/illustrations/mecano-kick-off-group.jpg"
@@ -28,6 +31,13 @@ features:
       label: "Meet the project members"
       link: "/people"
 
+  - title: "Our blog"
+    image: "images/illustrations/mecano-travel-mug.jpg"
+    content: "Each month, the MECANO PhDs publish blog posts, in which they explore topics linked to their research in and out of academia, tell about their stays at partner institutions, or write personal reflections."
+    button:
+      enable: true
+      label: "Read the latest blog posts"
+      link: "/blog"
 ---
 <!--
 {{< notice "Open PhD positions" >}}
