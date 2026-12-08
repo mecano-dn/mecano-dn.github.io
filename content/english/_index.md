@@ -8,17 +8,17 @@ banner:
 # Features
 features:
   - title: "MSCA Doctoral Network"
-      image: "images/illustrations/mecano-kick-off-group.jpg"
-      content: "MECANO is a doctoral network realised in the framework of MSCA Actions. It joins ten PhD projects hosted at five partner universities, each of which explores the themes of canon and canonicity from its unique angle."
-      bulletpoints:
-        - "5 universities"
-        - "9 partner institutions"
-        - "18 supervisors"
-        - "10 PhD candidates"
-      button:
-        enable: true
-        label: "Meet the project members"
-        link: "/people"
+    image: "images/illustrations/mecano-kick-off-group.jpg"
+    content: "MECANO is a doctoral network realised in the framework of MSCA Actions. It joins ten PhD projects hosted at five partner universities, each of which explores the themes of canon and canonicity from its unique angle."
+    bulletpoints:
+      - "5 universities"
+      - "9 partner institutions"
+      - "18 supervisors"
+      - "10 PhD candidates"
+    button:
+      enable: true
+      label: "Meet the project members"
+      link: "/people"
     
   - title: "MSCA Doctoral Network"
     image: "images/illustrations/mecano-kick-off-group.jpg"
