@@ -8,7 +8,7 @@ banner:
 # Features
 features:
   - title: "Who we are"
-    image: "images/illustrations/mecano-kick-off-group.jpg"
+    image: "images/illustrations/mecano-funded-by-eu.jpeg"
     content: "MECANO is a doctoral network realised in the framework of MSCA Actions. It joins ten PhD projects hosted at five partner universities, each of which explores the themes of canon and canonicity from its unique angle."
     bulletpoints:
       - "5 universities"
@@ -50,4 +50,4 @@ features:
 {{< /notice >}}
 -->
 
-test
+
