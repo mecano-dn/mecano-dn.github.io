@@ -8,7 +8,7 @@ categories: ["Blog"]
 author: "Timo Zarakovitis & Kendall Bitner"
 author_cat: "phds"
 tags: ["canonization", "publishing", "databases", "Brepols"]
-draft: true
+draft: false
 ---
 
 What role do publishers play in the construction, preservation, or evolution of canons? Do they worry about how their decisions might affect its development, or do they see themselves as but a small part of an enormously complex process? How do databases differ from traditional print publishing in these regards? These are some of the questions we (MECANO PhD candidates, Timo Zarakovitis and Kendall Bitner) brought with us to our joint secondment at Brepols Publishers—quite literally. In fact, we issued a questionnaire to our colleagues at the Corpus Christianorum Bibliotheek & Kenniscentrum (CCBK) to get their opinion on things canonical. We here paraphrase, summarize, and discuss some of the most interesting points from the responses we received, especially from Yannick Anné (Coordinating scientific collaborator, *CTLO:* <https://www.brepols.net/address-book?departments=CTLO>) and Julian Yolles (Publishing Manager, Editorial Team Brepols: <https://www.brepols.net/address-book?departments=EDSE>).
