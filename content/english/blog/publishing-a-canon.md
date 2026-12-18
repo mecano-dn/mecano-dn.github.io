@@ -75,4 +75,4 @@ Finally, the fact that they referenced pop culture and its impact in canonizatio
 
 Timo Zarakovitis & Kendall Bitner
 
-For more information on Brepols and its mission, please refer to: <https://www.corpuschristianorum.org/>
+For more information on Brepols, the CCBK, its team and its mission, please refer to: <https://www.corpuschristianorum.org/> and <https://www.brepols.net/>
